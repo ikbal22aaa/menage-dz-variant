@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311851386634",
+    "project_id": "menagedz",
+    "storage_bucket": "menagedz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311851386634:android:e3bead76b3b8c3fb2f1cf3",
+        "android_client_info": {
+          "package_name": "com.menagedz.menage_dz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJcRfl40jl5tP4P1HHqa0uhqZA5BMUCL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
